@@ -5,7 +5,7 @@ def press(num):
     expression = expression + str(num)
     equation.set(expression)
 
-# Function to evaluate the final expression
+# Function for evaluating the final expression
 def equalpress():
     try:
         global expression
